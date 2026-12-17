@@ -43,7 +43,26 @@ const styles=StyleSheet.create({
 
     },
     iconButton:{
-        
-    }
+        width:48,
+        height:48,
+        borderRadius:24,
+        backgroundColor:"#FFFFFF",
+        justifyContent:"center",
+        alignItems::"center",
+        shadowColor:"#000",
+        shadowOpacity:0.08,
+        shadowRadius:10,
+        shadowOffset:{
+            width:0,
+            height:4,
 
-})
+        },
+        elevation:5,
+    },
+
+    title:{
+        fontSize:24,
+        fontWeight:"700",
+        color:"#222",
+    },
+});
